@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="../brand/banner.png" alt="Posmed Studio, studio konten video edukasi" width="100%">
+  <img src="../brand/banner.png" alt="Posmed Studio, studio konten video animasi" width="100%">
 </p>
 
-Studio konten video edukasi tentang cara kerja benda di sekitar kita. Dari riset, naskah, animasi, sampai tayang, semuanya dikerjakan dengan kode.
+Studio konten video animasi berbahasa Indonesia, dari fakta yang bikin penasaran sampai cerita fiksi. Riset, naskah, animasi, sampai tayang, semuanya dikerjakan dengan kode.
 
 ## Kanal
 
